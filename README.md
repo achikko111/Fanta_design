@@ -13,7 +13,7 @@
 
 - 全部为 Android 安装包（`.apk`）。下载后用文件管理器打开即可安装。
 - 若系统提示「禁止安装未知来源应用」，请在设置中允许本应用/文件管理器的安装权限。
-- 除 Fanta echo 为通用包（arm64 / x86_64）外，其余三个为 arm64 单架构包，适配绝大多数现代 Android 手机。
+- 全部四个应用均为 **arm64 单架构包**，适配绝大多数现代 Android 手机。
 
 ## 校验值（SHA-256）
 
@@ -21,7 +21,7 @@
 |---|---|
 | Fanta-chit-1.25.0-arm64-v52.apk | `8b14fb7bb1380d4f6bc426d76a665a050054399ed4e8d1c5c4a4d2904b91f005` |
 | Fanta-chit-1.24.0-arm64-v51.apk | `80afff1226fa0a0bbc27b9de6985056c6f91def2d336275e28ae9f37f74825ad` |
-| fanta_echo-0.1.3+4-universal.apk | `7bb212eebf51fb6c646e6bcf1fb4eaac1349533cfb5ce02c2c8d70a42286fd55` |
+| fanta_echo-0.1.3+4-arm64.apk | `a69dee1b53f4b9ba78a5552d10c42a613c75126d97fba93b6943da90a26d0f09` |
 | Fanta-memo-1.18.8+52.apk | `c3cb35d2331de3a83769a80eb2ab4425729bc768daf8fbe419f2b1400a5f29ff` |
 | Fanta-srch-1.2.2-arm64-v6.apk | `a89fd39015dbc2ae254913d83f3a3bed3aec261814fa442beca7906ad198783b` |
 
